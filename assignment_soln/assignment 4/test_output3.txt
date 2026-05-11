@@ -1,0 +1,16 @@
+<KEYWORD, int>
+<ID, x>
+<OP, =>
+<NUM, 10>
+<SEP, ;>
+<ID, y>
+<OP, =>
+<ID, x>
+<INVALID, @> at line 2
+<NUM, 5>
+<SEP, ;>
+
+Symbol Table
+Name	Line No
+x	1
+y	2

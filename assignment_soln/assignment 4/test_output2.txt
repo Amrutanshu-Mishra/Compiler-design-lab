@@ -1,0 +1,26 @@
+<ID, sum>
+<OP, =>
+<ID, a>
+<OP, +>
+<ID, b>
+<OP, *>
+<NUM, 25>
+<SEP, ;>
+<KEYWORD, while>
+<SEP, (>
+<ID, sum>
+<RELOP, >=>
+<NUM, 100>
+<SEP, )>
+<ID, sum>
+<OP, =>
+<ID, sum>
+<OP, ->
+<NUM, 1>
+<SEP, ;>
+
+Symbol Table
+Name	Line No
+sum	1
+a	1
+b	1
